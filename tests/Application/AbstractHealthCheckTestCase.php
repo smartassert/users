@@ -18,12 +18,16 @@ abstract class AbstractHealthCheckTestCase extends AbstractApplicationTestCase
         $responseData = json_decode($response->getBody()->getContents(), true);
         self::assertIsArray($responseData);
 
-        $expectedResponseData = [
-            'database_connection' => true,
-            'database_entities' => true,
-            'jwt_configuration' => true,
-        ];
-
-        Assert::assertEquals($expectedResponseData, $responseData);
+        Assert::assertEquals(
+            [
+                'identifier' => 'users',
+                'status' => [
+                    'database_connection' => true,
+                    'database_entities' => true,
+                    'jwt_configuration' => true,
+                ],
+            ],
+            $responseData,
+        );
     }
 }

@@ -18,11 +18,15 @@ abstract class AbstractStatusTestCase extends AbstractApplicationTestCase
         $responseData = json_decode($response->getBody()->getContents(), true);
         self::assertIsArray($responseData);
 
-        $expectedResponseData = [
-            'ready' => $this->getExpectedReadyValue(),
-        ];
-
-        Assert::assertSame($expectedResponseData, $responseData);
+        Assert::assertEquals(
+            [
+                'identifier' => 'users',
+                'status' => [
+                    'ready' => $this->getExpectedReadyValue(),
+                ],
+            ],
+            $responseData,
+        );
     }
 
     abstract protected function getExpectedReadyValue(): bool;

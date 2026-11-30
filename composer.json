@@ -11,7 +11,7 @@
         "doctrine/doctrine-migrations-bundle": "^4.0",
         "gesdinet/jwt-refresh-token-bundle": "dev-master#e4b98ff53c7c88709da77df7a19d8183c7d23d50",
         "lexik/jwt-authentication-bundle": "^3.1",
-        "smartassert/health-check-bundle": "^8.1",
+        "smartassert/health-check-bundle": "^10.0",
         "smartassert/service-request": "^1.4",
         "symfony/console": "8.2.*",
         "symfony/dotenv": "8.2.*",
