@@ -11,7 +11,7 @@ use Doctrine\ORM\EntityManagerInterface;
 use Symfony\Component\PasswordHasher\Hasher\UserPasswordHasherInterface;
 use Symfony\Component\Uid\Ulid;
 
-class UserFactory
+readonly class UserFactory
 {
     public function __construct(
         private EntityManagerInterface $entityManager,
