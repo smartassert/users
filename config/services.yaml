@@ -19,6 +19,7 @@ parameters:
     health_check_bundle_status_path: '/'
     health_check_bundle_enable_status_readiness_inspector: true
     health_check_bundle_status_is_ready: '%env(bool:IS_READY)%'
+    health_check_bundle_identifier: 'users'
 
 services:
     # default configuration for services in *this* file
