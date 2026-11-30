@@ -22,7 +22,7 @@ abstract class AbstractStatusTestCase extends AbstractApplicationTestCase
             [
                 'identifier' => 'users',
                 'status' => [
-                    'ready' => false,
+                    'ready' => $this->getExpectedReadyValue(),
                 ],
             ],
             $responseData,
