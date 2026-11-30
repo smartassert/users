@@ -9,10 +9,10 @@ use App\Repository\ApiKeyRepository;
 use App\Security\IdentifiableUserInterface;
 use Symfony\Component\Uid\Ulid;
 
-class ApiKeyFactory
+readonly class ApiKeyFactory
 {
     public function __construct(
-        private readonly ApiKeyRepository $repository,
+        private ApiKeyRepository $repository,
     ) {}
 
     /**
